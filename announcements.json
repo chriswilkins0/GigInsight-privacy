@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-26T07:25:26Z",
+  "updatedAt": "2026-12-05T20:40:00Z",
   "announcements": [
+    {
+      "id": "2026-12-05-ios-build27-release",
+      "title": "Major iOS Update — Meet Your New Quick Controls!",
+      "body": "Platform: iOS (iPhone and iPad) — TestFlight Build 27\n\nGigInsight just got even better! Our latest iOS beta introduces:\n\n• Siri Voice Commands — Manage your shift and orders hands-free.\n• Dynamic Island & Live Activities — View and control your activity on supported devices.\n• Interactive Home Screen Widgets — Access essential shift and order controls directly from your Home Screen.\n• Improved Mileage Tracking & Analytics — Better insights into your earnings, time, mileage and profitability.\n• Improved Usability — Spend less time managing the app and more time earning.\n\nExplore the Siri and Quick Controls guides in Settings to learn how to get started.\n\nAs we approach our official launch, your feedback is more important than ever. Please report any bugs, inaccurate statistics, confusing features or suggestions through TestFlight.\n\nMake sure you're running the latest available build to experience all the improvements.\n\nThank you for being part of GigInsight's development!",
+      "publishedAt": "2026-12-05T20:40:00Z",
+      "category": "release"
+    },
     {
       "id": "2026-11-26-android-v0.4.46-release",
       "title": "GigInsight Beta Update — v0.4.46",

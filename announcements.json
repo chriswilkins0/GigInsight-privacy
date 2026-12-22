@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-05T20:40:00Z",
+  "updatedAt": "2026-12-22T17:54:58Z",
   "announcements": [
+    {
+      "id": "2026-12-22-android-v0.4.62-release",
+      "title": "Android beta update • Build 80 is live on Google Play",
+      "body": "GigInsight 0.4.62 (Build 80) is now available to Android beta testers. Open Google Play and tap Update if it’s offered. Keep your existing installation and saved records in place.\n\nSTART HERE\n\nTry Guided Practice to explore the new layout with sample data kept separate from your work history.\n\n• Shifts brings your timer, orders and earnings together. Quick Controls stay within reach as you move between tabs.\n• Mileage gives you a place to review recorded drives, correct discrepancies and fill in missing details.\n• Pending Tasks lets you confirm unchanged tips in one tap or enter the amount that actually posted.\n• Insights lets you switch between Classic and Compact layouts, compare weekdays and track progress toward weekly and monthly goals.\n\nIMPORTING SPARK EARNINGS?\n\nWhen you teach GigInsight both Incentives and Incentive Multipliers, the screenshot review now includes both amounts immediately. For example, $40 and $4 should show $44 in incentives. Check the highlighted amounts before saving.\n\nPROTECT YOUR HISTORY\n\nIn Settings, open Backup, Restore & Import to set up optional automatic backups. Choose a separate folder for each device or installation so one copy can’t overwrite another. If you use cloud storage, check that your files appear online.\n\nAfter updating, please check a familiar workday. Do your earnings, tips and mileage match what you saved? If anything looks off, use in-app feedback and include Build 80 and the steps you took.\n\nThanks for helping us test GigInsight!",
+      "publishedAt": "2026-12-22T17:54:58Z",
+      "category": "release"
+    },
     {
       "id": "2026-12-05-ios-build27-release",
       "title": "Major iOS Update — Meet Your New Quick Controls!",

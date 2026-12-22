@@ -19,10 +19,10 @@
 <body>
 <main>
   <h1>GigInsight Privacy Policy</h1>
-  <p class="muted"><strong>Effective date:</strong> November 3, 2026</p>
+  <p class="muted">Effective December 21, 2026</p>
 
   <div class="card">
-    <p><strong>Summary:</strong> GigInsight is designed to keep your gig-work information on your device. The app does not require an account, does not use advertising or general-purpose behavior analytics, and does not send your gig-work records to the developer. Google's Android ML Kit screenshot reader may send diagnostic and usage metrics to Google as described below. On supported Android and iOS releases, user-started automatic mileage tracking uses device location while a shift is active.</p>
+    <p><strong>Summary</strong> — WilkyWayDev publishes GigInsight. GigInsight is designed to keep your gig-work information on your device. The app does not require an account, does not use advertising or general-purpose behavior analytics, and does not send your gig-work records to the developer. Google's Android ML Kit screenshot reader may send diagnostic and usage metrics to Google as described below. On supported Android and iOS releases, user-started automatic mileage tracking uses device location while a shift is active.</p>
   </div>
 
   <h2>Information you enter or create</h2>
@@ -32,12 +32,16 @@
   <h2>Imports, exports, and backups</h2>
   <p>GigInsight can import supported files and can export or share backups or reports when you choose to do so. Imported data is processed for app functionality. When you export or share a file, your device's system file picker or share interface may let you choose another app or storage provider. GigInsight does not automatically send those files to the developer.</p>
 
+  <h2>Automatic backups on Android</h2>
+  <p>On versions with automatic backup, choosing and enabling a backup folder lets GigInsight periodically write updated copies after changes, including when the app is closed. A full backup can contain earnings, tips, mileage, precise drive endpoints, addresses, vehicles, work history, profiles, settings and Practice records. A cloud folder may sync this information to the provider you select. The provider controls remote upload timing, access, security and retention. Verifying a file in the selected folder does not confirm that remote sync has finished.</p>
+  <p>GigInsight keeps a latest and previous verified copy where available. It checks file integrity but does not separately encrypt the archive. Choose a private folder. Turning automatic backup off stops future scheduled writes. Delete existing copies, versions and trash separately with the provider.</p>
+  <p>Android may also back up or transfer eligible app files and preferences under your device and account settings. This can happen independently of the folder you choose in GigInsight. Manage those copies through your device or backup service.</p>
   <h2>Screenshot earnings import</h2>
-  <p>If you explicitly select an earnings screenshot, GigInsight processes it on your device to identify and highlight possible monetary amounts. On supported iPhones, it uses Apple's system Photos picker and on-device Vision text recognition. On supported Android devices, it uses the system file or photo picker and on-device text recognition. You must review and confirm earnings before they are saved; no screenshot silently updates your records.</p>
-  <p>GigInsight may temporarily cache the selected image to display it during review. It stores confirmed earnings, a locally saved image fingerprint for duplicate prevention, and any gig-profile layout positions you choose to teach it. The original screenshot is not included in the saved earnings record and is not sent to the developer. You can re-learn your profile layout if a gig application's screen changes. The iPhone feature does not require permission to browse your full photo library.</p>
+  <p>If you explicitly select an earnings screenshot, GigInsight processes it on your device to identify and highlight possible monetary amounts. On supported iPhones, it uses Apple's system Photos picker and on-device Vision text recognition. On supported Android devices, it uses the system file or photo picker and on-device text recognition. You must review and confirm earnings before they are saved. No screenshot silently updates your records.</p>
+  <p>GigInsight may temporarily cache the selected image to display it during review. It stores confirmed earnings, a locally saved image fingerprint for duplicate prevention, and any label text, category choices or layout positions you teach it for that profile. These learned settings can also be included in backups. The original screenshot is not included in the saved earnings record and is not sent to the developer. You can re-learn your profile layout if a gig application's screen changes. The iPhone feature does not require permission to browse your full photo library.</p>
 
   <h2>Data collection and sharing</h2>
-  <p>The current version of GigInsight does not operate a developer-controlled cloud backend and does not collect or transmit your gig-work records to the developer. GigInsight does not sell or rent your personal information.</p>
+  <p>GigInsight stores your work history locally. It does not send that history to a WilkyWayDev database. Network services described here may receive technical information. Your chosen destinations may receive your records. GigInsight does not sell or rent your personal information.</p>
   <p>GigInsight does not include advertising SDKs or general-purpose behavior analytics SDKs. The Android text-recognition component, Google ML Kit, can independently transmit limited technical diagnostics and API-usage metrics to Google as described below.</p>
 
   <h2>Android OCR diagnostic data (Google ML Kit)</h2>
@@ -48,6 +52,10 @@
   <p>On supported Android and iOS versions, GigInsight can use precise device location to automatically measure driving distance during a shift you start. GPS location can continue to be used while GigInsight is in the background, another app is on screen, or the device is locked. Mileage tracking stops when the user-started shift ends. If you do not grant location permission, you can still use GigInsight's other features and enter mileage manually.</p>
   <p>Driving distances, GPS-based mileage leg endpoints, saved places and the related history are maintained in GigInsight's local app storage. GigInsight does not upload these gig-work records or GPS history to a developer-controlled backend and does not use location for advertising or analytics. Your phone's operating-system location and reverse-geocoding services (including Apple Core Location and geocoding on iOS, and Android location and geocoding providers) may process location information to provide GPS fixes or readable addresses under their respective policies. If you export or share a backup or mileage report, the destination you select may receive information included in that export.</p>
 
+  <p>On Android, the system geocoder may send coordinates or an address you enter to its provider to find a readable address or map position. Older tracking configurations may use activity recognition to identify movement during a shift. On Android versions with Practice, simulated tracking does not record physical GPS mileage.</p>
+  <h2>Announcements and push notifications</h2>
+  <p>Supported versions check a public announcement file hosted by GitHub at startup and when you refresh, even if push alerts are off. GitHub receives ordinary request details such as your IP address and may retain technical logs under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The request does not include your earnings or mileage.</p>
+  <p>Supported Android versions initialize Google Firebase, which may generate an installation identifier. If you enable announcement alerts, Firebase Cloud Messaging uses a registration token, announcement topic subscription, app and device information and technical diagnostics to deliver and maintain notifications. Turning off announcement alerts within GigInsight requests unsubscription and deletion of the messaging token. If the request fails, for example while offline, those steps may be incomplete. The installation identifier and historical logs have separate lifetimes. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and retention information</a>. Local timer and tip reminders operate separately.</p>
   <h2>Notifications and background operation</h2>
   <p>Depending on platform and version, GigInsight may use Android foreground services or iOS user-started background location updates, plus operating-system notifications and quick controls, to support timers and automatic mileage recording while a shift is active even when the app is not on screen. This functionality does not, by itself, send your timer data to the developer.</p>
 
@@ -55,10 +63,10 @@
   <p>The current version does not require a GigInsight account or sign-in.</p>
 
   <h2>Data retention and deletion</h2>
-  <p>Your app data remains on your device until you delete records in the app, clear the app's storage where supported, or uninstall the app. Any backup files you create are controlled by you and remain wherever you choose to save or share them.</p>
+  <p>You can remove local records in the app where supported, clear app storage or uninstall. External and system backups can survive local deletion and may restore records. Remove them separately. Technical data is retained under the policies of the respective providers. If you contact support, we receive your email address and the information you send to answer your request. For questions about access or deletion, use the contact below. Avoid sending screenshots containing private records. We cannot delete files in your private storage on your behalf.</p>
 
   <h2>Security</h2>
-  <p>GigInsight keeps its working data in the app's local device storage rather than sending it to a developer-controlled server. Access to that data is protected by the security controls of your device. Exported backups or reports are stored only in locations you choose, so you should protect those files according to the sensitivity of the information they contain.</p>
+  <p>GigInsight keeps its working data in the app's local device storage rather than sending it to a developer-controlled server. Access to that data is protected by the security controls of your device. Protect your device, exported files and backup accounts against unauthorized access.</p>
 
   <h2>Children</h2>
   <p>GigInsight is intended for gig workers and is not directed to children.</p>
@@ -67,7 +75,7 @@
   <p>If GigInsight later adds features such as cloud accounts, analytics, advertising, subscriptions, or other new data-processing features, this Privacy Policy and applicable app-store disclosures will be updated as appropriate before or when those features are released.</p>
 
   <h2>Contact</h2>
-  <p>For privacy questions about GigInsight, email <a href="mailto:support@giginsight.app?subject=GigInsight%20Privacy%20Question">support@giginsight.app</a> or visit the <a href="support.html">GigInsight Support page</a>.</p>
+  <p>For privacy questions about GigInsight, email <a href="mailto:support@giginsight.app?subject=GigInsight%20Privacy%20Question">support@giginsight.app</a> or contact <a href="mailto:WilkyWayDev@gmail.com">WilkyWayDev@gmail.com</a>. You can also visit the <a href="support.html">GigInsight Support page</a>.</p>
   <p class="muted">See also the <a href="terms/">GigInsight Terms of Service</a>.</p>
 </main>
 </body>

@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-22T17:54:58Z",
+  "updatedAt": "2026-12-23T03:53:06Z",
   "announcements": [
+    {
+      "id": "2026-12-22-ios-build28-release",
+      "title": "🚀 GigInsight's Biggest iOS Update Yet!",
+      "body": "iOS Beta • Build 28\n\nA major update is now available through TestFlight! This release brings weeks of development and improvements to iPhone and iPad, substantially closing the feature gap between Android and iOS.\n\nWhat's new?\n\n🔄 Redesigned Navigation\nA reorganized interface with dedicated Shifts, Mileage, Insights and Settings tabs, customizable navigation and persistent tracking controls.\n\n🎓 Interactive Guided Practice\nLearn how to use GigInsight with realistic sample data, interactive tutorials and a separate practice environment that keeps your personal records protected.\n\n📊 Expanded Insights & HyperAnalytics\nExplore your profitability with customizable dashboards, compact layouts, weekday comparisons, historical trends and direct comparisons between different periods.\n\n💰 Improved Earnings & Tip Tracking\nBetter screenshot recognition, incentive handling, pending tip management and reconciliation of estimated versus finalized tips.\n\n🚗 Mileage & Expense Management\nImproved mileage review, historical corrections, vehicle cost calculations and tax reporting.\n\n🎯 Customizable Goals\nSet independent weekly and monthly earnings or operating profit targets across your selected gig platforms.\n\n🎨 Expanded Personalization\nCustomize your experience with additional appearance settings, theme options and dashboard controls.\n\n💾 Backup & Recovery\nExpanded backup and restoration capabilities to help protect your work history.\n\n🍎 Apple-Native Integration\nContinued support for Siri, Live Activities, Dynamic Island, Lock Screen controls and Home Screen widgets.\n\nWe need your feedback!\n\nThis is our most substantial iOS update to date. As we approach our official release, your feedback is especially important.\n\nPlease report any issues involving:\n\n• Missing or inaccurate historical data\n• Earnings or profitability calculations\n• Mileage tracking\n• Siri and Quick Controls\n• Screenshot recognition\n• Confusing layouts or functionality\n• Unexpected crashes or behavior\n\nPlease include screenshots and reproduction steps through TestFlight whenever possible.\n\nThank you for being part of GigInsight's development and helping us build a better tool for gig workers.",
+      "publishedAt": "2026-12-23T03:53:06Z",
+      "category": "release"
+    },
     {
       "id": "2026-12-22-android-v0.4.62-release",
       "title": "Android beta update • Build 80 is live on Google Play",
